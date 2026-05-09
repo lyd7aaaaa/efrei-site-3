@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Département Informatique — EFREI Paris Panthéon-Assas Université." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Équipe Enseignante — Département Informatique EFREI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    .logo-link {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-img {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .teacher-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .teacher-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .teacher-header {
+      background: var(--gradient);
+      padding: 2rem 1rem;
+      text-align: center;
+      color: var(--white);
+    }
+
+    .teacher-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .teacher-body {
+      padding: 1.2rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tag {
+      background: rgba(0,53,128,0.08);
+      color: var(--primary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+
+
+    <a href="../index.html" class="logo-link">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+    </a>
+
+    <div class="logo-text">
+      <span>EFREI Paris</span>
+      <span>Département Informatique</span>
+    </div>
+
+    <nav>
+      <button class="burger" aria-label="Menu"></button>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="breadcrumb"><a href="../index.html">Accueil</a> › Équipe enseignante</p>
+      <h1>Équipe enseignante</h1>
+    </div>
+  </div>
+
+  <!-- ENSEIGNANTS -->
+  <section class="section">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <span class="section-tag">Enseignants</span>
+        <h2>Corps enseignant</h2>
+      </div>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:1.5rem;">
+
+        <div class="teacher-card">
+          <div class="teacher-header">
+            <div class="teacher-avatar">MH</div>
+            <h3>Mohamed Hamidi</h3>
+            <div>Chef de département</div>
+          </div>
+          <div class="teacher-body">
+            <p>Responsable du module TI402 et développement web.</p>
+            <div class="tags">
+              <span class="tag">Web</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card">
+          <div class="teacher-header">
+            <div class="teacher-avatar">YM</div>
+            <h3>Youssef Ait El Mahjoub</h3>
+            <div>Algorithmique</div>
+          </div>
+          <div class="teacher-body">
+            <p>Spécialiste des graphes et structures de données.</p>
+            <div class="tags">
+              <span class="tag">Algorithmique</span>
+              <span class="tag">C++</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card">
+          <div class="teacher-header">
+            <div class="teacher-avatar">CK</div>
+            <h3>Cherifa Ben Khelil</h3>
+            <div>Machine Learning</div>
+          </div>
+          <div class="teacher-body">
+            <p>Deep learning et intelligence artificielle.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="teacher-card">
+          <div class="teacher-header">
+            <div class="teacher-avatar">AG</div>
+            <h3>Asma Gabis</h3>
+            <div>Cybersécurité</div>
+          </div>
+          <div class="teacher-body">
+            <p>Experte en sécurité informatique et RGPD.</p>
+            <div class="tags">
+              <span class="tag">Sécurité</span>
+              <span class="tag">Pentest</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  <section class="section" style="background:var(--white);">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <span class="section-tag">Récapitulatif</span>
+        <h2>Intervenants</h2>
+      </div>
+
+      <table style="width:100%; border-collapse:collapse;">
+        <thead>
+          <tr style="background:var(--gradient); color:white;">
+            <th>Nom</th>
+            <th>Module</th>
+            <th>Statut</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Hamidi</td><td>Web</td><td>Permanent</td></tr>
+          <tr><td>Ait El Mahjoub</td><td>ML</td><td>Permanent</td></tr>
+          <tr><td>Ben Khelil</td><td>Sécurité</td><td>Associée</td></tr>
+        </tbody>
+      </table>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+      <p>
+        EFREI Paris — Département Informatique<br>
+        30–32 avenue de la République, 94800 Villejuif
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liens utiles</h4>
+      <ul>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="#">Intranet</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025–2026 EFREI Paris — TI402 Projet Web</span>
+  </div>
+
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

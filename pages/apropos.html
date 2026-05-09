@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Département Informatique — EFREI Paris Panthéon-Assas Université." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos — Département Informatique EFREI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    .logo-link {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-img {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .member-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .member-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .member-top {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 1.5rem;
+    }
+
+    .member-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: var(--gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      border: 3px solid var(--accent);
+    }
+
+    .member-info h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .member-info .role {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .project-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 3rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+
+    <!-- LOGO -->
+    <a href="../index.html" class="logo-link">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+    </a>
+
+    <div class="logo-text">
+      <span>EFREI Paris</span>
+      <span>Département Informatique</span>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <button class="burger" aria-label="Menu"></button>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="breadcrumb"><a href="../index.html">Accueil</a> › À propos</p>
+      <h1>À propos du projet</h1>
+    </div>
+  </div>
+
+  <!-- PROJET -->
+  <section class="section">
+    <div class="section-inner">
+
+      <div class="section-header">
+        <span class="section-tag">Le projet</span>
+        <h2>TI402 — Projet Web</h2>
+        <p>Site du département Informatique de l'EFREI</p>
+      </div>
+
+      <div class="project-box">
+        <h3 style="color:var(--primary); margin-bottom:1rem;">Description du projet</h3>
+
+        <p style="color:var(--text-muted); margin-bottom:1rem;">
+          Ce site a été développé dans le cadre du module <strong>TI402</strong>
+          à l'EFREI Paris (promo 2025–2026).
+        </p>
+
+        <p style="color:var(--text-muted);">
+          Il comprend 5 pages principales permettant de présenter le département,
+          les formations, l’équipe et les contacts.
+        </p>
+      </div>
+
+      <!-- MEMBRES -->
+      <div class="section-header" style="text-align:left;">
+        <span class="section-tag">Équipe</span>
+        <h2>Membres du groupe</h2>
+      </div>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem;">
+
+        <div class="member-card">
+          <div class="member-top">
+            <div class="member-avatar">C</div>
+            <div class="member-info">
+              <h3>FOPA Cerena</h3>
+              <div class="role">Développeuse CSS / JavaScript</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-top">
+            <div class="member-avatar">L</div>
+            <div class="member-info">
+              <h3>SAÏDANI Lydia</h3>
+              <div class="role">Développeuse HTML / CSS</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+      <p>
+        EFREI Paris — Département Informatique<br>
+        30–32 avenue de la République, 94800 Villejuif
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Projet TI402</h4>
+      <ul>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="#">Dépôt GitHub</a></li>
+        <li><a href="#">Maquette Miro</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025–2026 EFREI Paris — TI402 Projet Web</span>
+    <nav class="footer-nav-bar">
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

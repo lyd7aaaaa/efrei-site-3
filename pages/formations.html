@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="description" content="Département Informatique — EFREI Paris Panthéon-Assas Université." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Cours & Formations — Département Informatique EFREI</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+ <link rel="stylesheet" href="../css/style.css" />
+ <style>
+ .filter-bar { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem; }
+ .filter-btn {
+ padding: 0.5rem 1.25rem;
+ border-radius: 50px;
+ border: 2px solid var(--border);
+ background: var(--white);
+ color: var(--text-muted);
+ font-family: var(--font-body);
+ font-size: 0.9rem;
+ font-weight: 600;
+ cursor: pointer;a
+ transition: var(--transition);
+ }
+ .filter-btn:hover, .filter-btn.active {
+ border-color: var(--primary);
+ background: var(--primary);
+ color: var(--white);
+ }
+ .search-bar {
+ position: relative;
+ max-width: 420px;
+ margin-bottom: 2rem;
+ }
+ .search-bar input {
+ padding-left: 2.8rem;
+ border-radius: 50px;
+ }
+ .search-bar::before {
+ content: '';
+ position: absolute;
+ left: 1rem;
+ top: 50%;
+ transform: translateY(-50%);
+ font-size: 1rem;
+ z-index: 1;
+ }
+ .card-level {
+ font-size: 0.78rem;
+ font-weight: 700;
+ letter-spacing: 0.06em;
+ text-transform: uppercase;
+ color: var(--text-muted);
+ margin-bottom: 0.5rem;
+ }
+ .card-credits {
+ display: flex;
+ align-items: center;
+ gap: 0.4rem;
+ margin-top: 1rem;
+ font-size: 0.85rem;
+ color: var(--text-muted);
+ }
+ .programme-grid {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 2rem;
+ }
+ .programme-block {
+ background: var(--white);
+ border-radius: var(--radius);
+ border: 1px solid var(--border);
+ overflow: hidden;
+ box-shadow: var(--shadow);
+ }
+ .programme-block-header {
+ background: var(--gradient);
+ color: var(--white);
+ padding: 1.25rem 1.5rem;
+ }
+ .programme-block-header h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+ .programme-block-header span { font-size: 0.82rem; opacity: 0.8; }
+ .programme-block-body { padding: 1.25rem 1.5rem; }
+ .programme-item {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 0.6rem 0;
+ border-bottom: 1px solid var(--border);
+ font-size: 0.92rem;
+ }
+ .programme-item:last-child { border-bottom: none; }
+ .programme-item strong { color: var(--primary); font-size: 0.8rem; }
+ @media (max-width: 700px) { .programme-grid { grid-template-columns: 1fr; } }
+ </style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+
+
+    <a href="../index.html" class="logo-link">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+    </a>
+
+    <div class="logo-text">
+      <span>EFREI Paris</span>
+      <span>Département Informatique</span>
+    </div>
+
+    <nav>
+      <button class="burger" aria-label="Menu"></button>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+ <main>
+ <div class="page-hero">
+ <div class="page-hero-inner">
+ <p class="breadcrumb"><a href="../index.html">Accueil</a> › Formations</p>
+ <h1>Cours & Formations</h1>
+ <p></p>
+ </div>
+ </div>
+
+ <!-- MODULES -->
+ <section class="section">
+ <div class="section-inner">
+ <div class="section-header" style="text-align:left; margin-bottom:2rem;">
+ <span class="section-tag">Catalogue</span>
+ <h2>Modules</h2>
+ </div>
+
+ <div class="search-bar">
+ <input type="text" id="searchInput" placeholder="Rechercher un cours..." />
+ </div>
+
+ <div class="filter-bar">
+ <button class="filter-btn active" data-filter="all">Tous</button>
+ <button class="filter-btn" data-filter="L3">Licence 3</button>
+ <button class="filter-btn" data-filter="M1">Master 1</button>
+ <button class="filter-btn" data-filter="M2">Master 2</button>
+ </div>
+
+ <div class="cards-grid">
+ <div class="card fade-up" data-search="programmation web html css javascript ti402" data-filter="L3">
+  <div class="card-level">Licence 3 — TI402</div>
+ <h3>Programmation Web</h3>
+ <p>HTML5, CSS3, JavaScript. Responsive design, validation W3C.</p>
+ <div class="card-credits">4 ECTS · 40h · S6</div>
+ </div>
+ <div class="card fade-up" data-search="algorithmes structures données complexité" data-filter="L3">
+  <div class="card-level">Licence 3</div>
+ <h3>Algorithmique avancée</h3>
+ <p>Structures de données, graphes, arbres, complexité, tris.</p>
+ <div class="card-credits">5 ECTS · 48h · S5</div>
+ </div>
+ <div class="card fade-up" data-search="base de données sql nosql modélisation" data-filter="L3">
+  <div class="card-level">Licence 3</div>
+ <h3>Bases de données</h3>
+ <p>SQL avancé, modélisation relationnelle, intro NoSQL (MongoDB, Redis).</p>
+ <div class="card-credits">4 ECTS · 36h · S5</div>
+ </div>
+ <div class="card fade-up" data-search="réseaux tcp ip protocoles sécurité" data-filter="M1">
+  <div class="card-level">Master 1</div>
+ <h3>Réseaux & Protocoles</h3>
+ <p>TCP/IP, routage, VPN, administration réseau.</p>
+ <div class="card-credits">5 ECTS · 44h · S7</div>
+ </div>
+ <div class="card fade-up" data-search="machine learning intelligence artificielle python sklearn" data-filter="M1">
+  <div class="card-level">Master 1</div>
+ <h3>Machine Learning</h3>
+ <p>Supervisé, non-supervisé, réseaux de neurones, métriques.</p>
+ <div class="card-credits">6 ECTS · 52h · S7</div>
+ </div>
+ <div class="card fade-up" data-search="cloud aws azure devops docker kubernetes" data-filter="M1">
+  <div class="card-level">Master 1</div>
+ <h3>Cloud Computing & DevOps</h3>
+ <p>AWS, Azure, Docker, Kubernetes, CI/CD, Terraform.</p>
+ <div class="card-credits">5 ECTS · 48h · S8</div>
+ </div>
+ <div class="card fade-up" data-search="cybersécurité ethical hacking pentest sécurité" data-filter="M2">
+  <div class="card-level">Master 2</div>
+ <h3>Cybersécurité avancée</h3>
+ <p>Pentest, forensique, RGPD, ISO 27001.</p>
+ <div class="card-credits">6 ECTS · 56h · S9</div>
+ </div>
+ <div class="card fade-up" data-search="deep learning nlp transformers computer vision" data-filter="M2">
+  <div class="card-level">Master 2</div>
+ <h3>Deep Learning & NLP</h3>
+ <p>Transformers, BERT, GPT, PyTorch, traitement du langage.</p>
+ <div class="card-credits">7 ECTS · 60h · S9</div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- PROGRAMME -->
+ <section class="section" style="background:var(--white);">
+ <div class="section-inner">
+ <div class="section-header">
+ <span class="section-tag">Programme</span>
+ <h2>Organisation des études</h2>
+ 
+ </div>
+ <div class="programme-grid">
+ <div class="programme-block">
+ <div class="programme-block-header">
+ <h3>Licence 3 (Bac+3)</h3>
+ <span>Fondamentaux & spécialisation initiale</span>
+ </div>
+ <div class="programme-block-body">
+ <div class="programme-item"><span>Programmation Web (TI402)</span><strong>40h</strong></div>
+ <div class="programme-item"><span>Algorithmique avancée</span><strong>48h</strong></div>
+ <div class="programme-item"><span>Bases de données</span><strong>36h</strong></div>
+ <div class="programme-item"><span>Systèmes d'exploitation</span><strong>32h</strong></div>
+ <div class="programme-item"><span>Mathématiques pour l'info</span><strong>44h</strong></div>
+ </div>
+ </div>
+ <div class="programme-block">
+ <div class="programme-block-header">
+ <h3>Master 1 (Bac+4)</h3>
+ <span>Approfondissement & projets</span>
+ </div>
+ <div class="programme-block-body">
+ <div class="programme-item"><span>Machine Learning</span><strong>52h</strong></div>
+ <div class="programme-item"><span>Cloud Computing & DevOps</span><strong>48h</strong></div>
+ <div class="programme-item"><span>Réseaux & Protocoles</span><strong>44h</strong></div>
+ <div class="programme-item"><span>Génie Logiciel</span><strong>40h</strong></div>
+ <div class="programme-item"><span>Stage entreprise (4 mois)</span><strong>—</strong></div>
+ </div>
+ </div>
+ <div class="programme-block">
+ <div class="programme-block-header">
+ <h3>Master 2 (Bac+5)</h3>
+ <span>Expertise & spécialisation</span>
+ </div>
+ <div class="programme-block-body">
+ <div class="programme-item"><span>Deep Learning & NLP</span><strong>60h</strong></div>
+ <div class="programme-item"><span>Cybersécurité avancée</span><strong>56h</strong></div>
+ <div class="programme-item"><span>Management de projet IT</span><strong>36h</strong></div>
+ <div class="programme-item"><span>Droit du numérique</span><strong>24h</strong></div>
+ <div class="programme-item"><span>Projet de fin d'études (6 mois)</span><strong>—</strong></div>
+ </div>
+ </div>
+ <div class="programme-block">
+ <div class="programme-block-header">
+ <h3>FAQ Formation</h3>
+ <span>Questions fréquentes</span>
+ </div>
+ <div class="programme-block-body" style="padding:0;">
+ <div class="accordion-item">
+ <button class="accordion-header">Quelles sont les conditions d'admission ? <span class="accordion-icon">+</span></button>
+ <div class="accordion-body">L3 : sur dossier (BTS/DUT/CPGE). M1/M2 : sur titre ou concours. VAE possible.</div>
+ </div>
+ <div class="accordion-item">
+ <button class="accordion-header">Y a-t-il des options en alternance ? <span class="accordion-icon">+</span></button>
+ <div class="accordion-body">Oui, à partir du M1. Rythme : 3 jours entreprise / 2 jours cours.</div>
+ </div>
+ <div class="accordion-item">
+ <button class="accordion-header">Quels débouchés après le diplôme ? <span class="accordion-icon">+</span></button>
+ <div class="accordion-body">Développeur, data scientist, architecte cloud, consultant sécu, chef de projet IT.</div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- TABLEAU HORAIRES -->
+ <section class="section">
+ <div class="section-inner">
+ <div class="section-header">
+ <span class="section-tag">Agenda</span>
+ <h2>Permanences & événements</h2>
+ 
+ </div>
+
+ <div class="filter-bar" style="margin-bottom:1.5rem;">
+ <button class="filter-btn active" data-filter="all">Tout afficher</button>
+ <button class="filter-btn" data-filter="permanence">Permanences</button>
+ <button class="filter-btn" data-filter="evenement">Événements</button>
+ <button class="filter-btn" data-filter="examen">Examens</button>
+ </div>
+
+ <div class="table-wrapper">
+ <table>
+ <thead>
+ <tr>
+ <th>Date</th>
+ <th>Intitulé</th>
+ <th>Enseignant / Responsable</th>
+ <th>Lieu</th>
+ <th>Type</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr class="agenda-row" data-type="permanence">
+ <td>Lun. 10 Nov.</td>
+ <td>Permanence TI402 — Projet Web</td>
+ <td>M. Hamidi</td>
+ <td>Salle B204</td>
+ <td><span class="badge badge-blue">Permanence</span></td>
+ </tr>
+ <tr class="agenda-row" data-type="evenement">
+ <td>Mer. 12 Nov.</td>
+ <td>Hackathon IA — Inscriptions ouvertes</td>
+ <td>Département Info</td>
+ <td>Amphi A</td>
+ <td><span class="badge badge-gold">Événement</span></td>
+ </tr>
+ <tr class="agenda-row" data-type="examen">
+ <td>Ven. 14 Nov.</td>
+ <td>Partiel Algorithmique S5</td>
+ <td>Mme Gabis</td>
+ <td>Salle C110</td>
+ <td><span class="badge badge-green">Examen</span></td>
+ </tr>
+ <tr class="agenda-row" data-type="permanence">
+ <td>Lun. 17 Nov.</td>
+ <td>Permanence Machine Learning</td>
+ <td>M. El Mahjoub</td>
+ <td>Salle B302</td>
+ <td><span class="badge badge-blue">Permanence</span></td>
+ </tr>
+ <tr class="agenda-row" data-type="evenement">
+ <td>Mar. 18 Nov.</td>
+ <td>Conférence Cybersécurité — Invité ANSSI</td>
+ <td>Mme Ben Khelil</td>
+ <td>Amphi B</td>
+ <td><span class="badge badge-gold">Événement</span></td>
+ </tr>
+ <tr class="agenda-row" data-type="examen">
+ <td>Jeu. 20 Nov.</td>
+ <td>Rendu Projet Web TI402</td>
+ <td>M. Hamidi</td>
+ <td>Moodle / Git</td>
+ <td><span class="badge badge-green">Examen</span></td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </section>
+ </main>
+
+ <footer>
+ <div class="footer-inner">
+ <div class="footer-brand">
+ <div class="logo-badge"><svg class="efrei-logo-svg" viewBox="0 0 56 24" xmlns="http://www.w3.org/2000/svg" aria-label="EFREI">
+            <rect x="0" y="0" width="5" height="24" fill="#a78bfa"/>
+            <rect x="7" y="0" width="3" height="24" fill="#5b21b6"/>
+            <text x="12" y="17.5" font-family="Arial,sans-serif" font-weight="900" font-size="16" fill="#5b21b6" letter-spacing="-0.5">efrei</text>
+          </svg></div>
+ <p>EFREI Paris — Département Informatique<br/>30–32 avenue de la République, 94800 Villejuif</p>
+ </div>
+ <div class="footer-col">
+ <h4>Navigation</h4>
+ <ul>
+ <li><a href="../index.html">Accueil</a></li>
+ <li><a href="formations.html">Formations</a></li>
+ <li><a href="equipe.html">Équipe</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ </div>
+ <div class="footer-col">
+ <h4>Liens utiles</h4>
+ <ul>
+ <li><a href="apropos.html">À propos du projet</a></li>
+ <li><a href="#">Intranet étudiant</a></li>
+ <li><a href="#">Espace enseignant</a></li>
+ </ul>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <span>© 2025-2026 EFREI Paris — TI402 Projet Web</span>
+ <nav class="footer-nav-bar">
+<a href="apropos.html">À propos</a>
+<a href="contact.html">Contact</a>
+ </nav>
+ </div>
+ </footer>
+
+ <script src="../js/main.js"></script>
+ <script>
+ // Filter cards by level
+ document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
+ btn.addEventListener('click', function() {
+ const filter = this.getAttribute('data-filter');
+ // Only apply to card grid (not agenda)
+ if (document.querySelector('.cards-grid')) {
+ document.querySelectorAll('.cards-grid .card').forEach(card => {
+ if (filter === 'all' || card.getAttribute('data-filter') === filter) {
+ card.style.display = '';
+ } else {
+ card.style.display = 'none';
+ }
+ });
+ }
+ });
+ });
+ </script>
+</body>
+</html>

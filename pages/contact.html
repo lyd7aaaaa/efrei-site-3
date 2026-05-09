@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Département Informatique — EFREI Paris Panthéon-Assas Université." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Département Informatique EFREI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    .logo-link {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-img {
+      height: 60px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 3rem;
+    }
+
+    .contact-info-card {
+      background: var(--gradient);
+      border-radius: var(--radius);
+      padding: 2rem;
+      color: var(--white);
+      position: sticky;
+      top: 90px;
+    }
+
+    .form-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    @media (max-width: 800px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+      .contact-info-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+
+    <a href="../index.html" class="logo-link">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+    </a>
+
+    <div class="logo-text">
+      <span>EFREI Paris</span>
+      <span>Département Informatique</span>
+    </div>
+
+    <nav>
+      <button class="burger" aria-label="Menu"></button>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <p class="breadcrumb"><a href="../index.html">Accueil</a> › Contact</p>
+      <h1>Contactez-nous</h1>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="contact-layout">
+
+        <div class="contact-info-card">
+          <h3>Informations pratiques</h3>
+
+          <p><strong>Adresse</strong><br>
+          30–32 avenue de la République<br>
+          94800 Villejuif</p>
+
+          <p><strong>Téléphone</strong><br>
+          +33 (0)1 89 53 06 00</p>
+
+          <p><strong>Email</strong><br>
+          info@efrei.fr</p>
+
+          <p><strong>Horaires</strong><br>
+          Lun–Ven : 9h00 – 17h30<br>
+          Sam : 9h00 – 12h30</p>
+
+          <div style="margin-top:2rem; text-align:center; opacity:0.8;">
+            📍 Villejuif
+          </div>
+        </div>
+
+        <!-- FORMULAIRE -->
+        <div class="form-card">
+          <h3>Envoyer un message</h3>
+          <p>Les champs marqués * sont obligatoires.</p>
+
+          <form id="contactForm">
+
+            <div class="form-group">
+              <label>Nom *</label>
+              <input type="text" placeholder="Lydia SAÏDANI😜">
+            </div>
+
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" placeholder="lydialastar@exemple.fr">
+            </div>
+
+            <div class="form-group">
+              <label>Sujet *</label>
+              <select>
+                <option>Choisissez</option>
+                <option>Admission</option>
+                <option>Formation</option>
+                <option>Stage</option>
+                <option>Autre</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Message *</label>
+              <textarea placeholder="Votre message..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>
+                <input type="checkbox"> J'accepte la politique de confidentialité
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-dark" style="width:100%;">
+              Envoyer
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <img src="../img/logo.jpg" alt="Logo EFREI" class="logo-img">
+      <p>
+        EFREI Paris — Département Informatique<br>
+        30–32 avenue de la République, 94800 Villejuif
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liens utiles</h4>
+      <ul>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="#">Intranet</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025–2026 EFREI Paris — TI402 Projet Web</span>
+    <nav class="footer-nav-bar">
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+</footer>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>
