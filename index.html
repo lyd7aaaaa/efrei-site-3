@@ -12,34 +12,34 @@
 </head>
 
 <body>
-
-<!-- HEADER -->
 <header>
- <div class="header-inner">
+  <div class="header-inner">
 
-  <!-- LOGO FIXE (sans SVG violet) -->
-  <a href="index.html">
-    <img src="../img/logo.jpg" alt="logo_img" width="200" height="100">
+    <!-- LOGO -->
+    <a href="index.html" class="logo-link">
+      <img src="img/logo.jpg" alt="Logo EFREI" class="logo-img">
+    </a>
+
     <div class="logo-text">
       <span>EFREI Paris</span>
       <span>Département Informatique</span>
     </div>
-  </a>
 
-  <nav>
-    <button class="burger" aria-label="Menu" aria-expanded="false"></button>
+    <!-- NAV -->
+    <nav>
+      <button class="burger" aria-label="Menu"></button>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="pages/formations.html">Formations</a></li>
+        <li><a href="pages/equipe.html">Équipe</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/apropos.html">À propos</a></li>
+      </ul>
+    </nav>
 
-    <ul>
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="pages/formations.html">Formations</a></li>
-      <li><a href="pages/equipe.html">Équipe</a></li>
-      <li><a href="pages/contact.html">Contact</a></li>
-      <li><a href="pages/apropos.html">À propos</a></li>
-    </ul>
-  </nav>
-
- </div>
+  </div>
 </header>
+
 
 <main>
 
@@ -57,13 +57,50 @@
  </div>
 </section>
 
+<!-- CAROUSEL -->
+<section class="section">
+ <div class="section-inner">
+  <div class="section-header">
+    <span class="section-tag">À la une</span>
+    <h2>Focus sur nos projets</h2>
+  </div>
+
+  <div class="carousel-wrapper">
+    <div class="carousel-track">
+      <article class="carousel-slide">
+        <h3>Développement full stack</h3>
+        <p>Découvrez nos étudiants concevant des applications web modernes avec React, Node.js et bases de données Cloud.</p>
+      </article>
+      <article class="carousel-slide">
+        <h3>Cybersécurité active</h3>
+        <p>Nos formations préparent aux audits, au pentest et à la sécurité des infrastructures critiques.</p>
+      </article>
+      <article class="carousel-slide">
+        <h3>Intelligence artificielle</h3>
+        <p>Projets d’IA appliquée en vision, NLP et data science réalisés avec Python et PyTorch.</p>
+      </article>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn prev" aria-label="Précédent">‹</button>
+      <div class="carousel-dots">
+        <button class="dot active" type="button"></button>
+        <button class="dot" type="button"></button>
+        <button class="dot" type="button"></button>
+      </div>
+      <button class="carousel-btn next" aria-label="Suivant">›</button>
+    </div>
+  </div>
+ </div>
+</section>
+
 <!-- STATS -->
 <div class="stats-band">
  <div class="stats-inner">
-  <div class="stat-item"><strong>1200+</strong><span>Étudiants</span></div>
-  <div class="stat-item"><strong>35</strong><span>Enseignants</span></div>
-  <div class="stat-item"><strong>12</strong><span>Parcours</span></div>
-  <div class="stat-item"><strong>98%</strong><span>Insertion pro</span></div>
+  <div class="stat-item"><strong data-count="1200" data-suffix="+">0</strong><span>Étudiants</span></div>
+  <div class="stat-item"><strong data-count="35">0</strong><span>Enseignants</span></div>
+  <div class="stat-item"><strong data-count="12">0</strong><span>Parcours</span></div>
+  <div class="stat-item"><strong data-count="98" data-suffix="%">0</strong><span>Insertion pro</span></div>
  </div>
 </div>
 
@@ -129,7 +166,7 @@
  <div class="footer-inner">
 
   <div class="footer-brand">
-    <img src="../img/logo.jpg" alt="logo EFREI" width="140">
+    <img src="img/logo.jpg" alt="logo EFREI" width="140">
     <p>EFREI Paris — Département Informatique<br/>Villejuif</p>
   </div>
 
